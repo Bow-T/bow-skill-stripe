@@ -8,7 +8,7 @@ Cả hai skill của repo này đều từ nguồn ngoài; không có skill nào
 
 | Skill | Nguồn | Commit | Giấy phép | Đã sửa |
 | --- | --- | --- | --- | --- |
-| `stripe-best-practices` | [stripe/ai](https://github.com/stripe/ai) `skills/stripe-best-practices` | `27db051dba7cee2e13d2dbf6d65939cf412f5b3c` (2026-10-02) | MIT | Không — nguyên văn, đủ `SKILL.md` + 6 file `references/` |
+| `stripe-best-practices` | [stripe/ai](https://github.com/stripe/ai) `skills/stripe-best-practices` | `335fe82ee80360ef58431ed621446dcc5ecad105` (2026-12-24) | MIT | Không — nguyên văn, đủ `SKILL.md` + 6 file `references/` |
 | `upgrade-stripe` | [stripe/ai](https://github.com/stripe/ai) `skills/upgrade-stripe` | `27db051dba7cee2e13d2dbf6d65939cf412f5b3c` (2026-10-02) | MIT | Không — nguyên văn |
 
 Văn bản giấy phép: [`LICENSES/stripe-ai-MIT.txt`](LICENSES/stripe-ai-MIT.txt) (chép từ `LICENSE` ở gốc nguồn).

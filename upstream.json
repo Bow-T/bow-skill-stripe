@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "skill": "stripe-best-practices",
+      "repo": "stripe/ai",
+      "path": "skills/stripe-best-practices",
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
+      "kind": "copy"
+    },
+    {
+      "skill": "upgrade-stripe",
+      "repo": "stripe/ai",
+      "path": "skills/upgrade-stripe",
+      "commit": "27db051dba7cee2e13d2dbf6d65939cf412f5b3c",
+      "kind": "copy"
+    }
+  ]
+}
